@@ -1,6 +1,6 @@
 # Kawarjia – versions de test
 
-Jeu de football tunisien de Thyna Apps. Cette page ne contient que les fichiers de test.
+Jeu de football tunisien de Thynext Apps. Cette page ne contient que les fichiers de test.
 
 ## Android
 
