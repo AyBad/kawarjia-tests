@@ -4,7 +4,7 @@ Jeu de football tunisien de Thynext Apps. Cette page ne contient que les fichier
 
 ## Android
 
-**[Télécharger l'APK](https://github.com/AyBad/kawarjia-tests/raw/main/Kawarjia.apk)** (toujours la dernière version – actuellement 0.48)
+**[Télécharger l'APK](https://github.com/AyBad/kawarjia-tests/raw/main/Kawarjia.apk)** (toujours la dernière version – actuellement 0.49)
 
 1. Ouvrir le lien sur le téléphone : l'APK se télécharge.
 2. Toucher le fichier. La première fois, autoriser l'installation depuis le navigateur (« Sources inconnues »).
