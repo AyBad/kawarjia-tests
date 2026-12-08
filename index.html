@@ -3,7 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Kawarjia</title>
+    <title>Kawarjia</title>
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Kawarjia">
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -56,6 +58,8 @@
         updateBannerVisibility();
       }
 
+      window.addEventListener("error", function (e) { try { unityShowBanner("Erreur : " + (e.message || e) + (e.filename ? " (" + e.filename.split("/").pop() + ":" + e.lineno + ")" : ""), "error"); } catch (x) { } });
+      window.addEventListener("unhandledrejection", function (e) { try { unityShowBanner("Erreur : " + (e.reason && e.reason.message ? e.reason.message : e.reason), "error"); } catch (x) { } });
       var buildUrl = "Build";
       var loaderUrl = buildUrl + "/Web.loader.js";
       var config = {
@@ -72,7 +76,7 @@
 
         companyName: "Thynext Apps",
         productName: "Kawarjia",
-        productVersion: "0.40",
+        productVersion: "0.48",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -110,7 +114,8 @@
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        // iPhone (écran x3) : rendu limité à x2 pour économiser la mémoire de Safari
+        config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 2);
 
 
       } else {
